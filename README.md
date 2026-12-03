@@ -1,12 +1,8 @@
 <div align="center">
 
-<!-- Header Banner (Zero Paywalls / Watermarks) -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:1E293B,100:FBBF24&height=210§ion=header&text=Reyden%20Belarmino&fontSize=46&fontColor=FBBF24&fontAlignY=38&desc=gintaki%20%E2%80%A2%20Frontend%20%26%20Full-Stack%20Engineer&descAlignY=58&descColor=E2E8F0&animation=fadeIn" width="100%" alt="Header Banner" />
+<img src="./banner.svg" width="100%" alt="Reyden Belarmino Banner" />
 
-<!-- Animated Typing Headline -->
-<a href="https://github.com/reydenbelarmino52-pixel">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&duration=3000&pause=1000&color=FBBF24¢er=true&vCenter=true&width=680&height=38&lines=Frontend+%26+Full-Stack+Engineer;Crafting+Fast%2C+Modern+%26+Scalable+Web+%26+Mobile+Apps;TypeScript+%E2%80%A2+Kotlin+%E2%80%A2+PHP+%E2%80%A2+Flutter+%E2%80%A2+JavaScript;Building+useful+software+%26+shipping+in+public" alt="Dynamic Typing Headline" />
-</a>
+<br/>
 
 <p><strong>Frontend & Full-Stack Engineer</strong> • <em>The Public Internet</em></p>
 <p>Building high-performance applications, solving real-world challenges, and sharing the build in public.</p>
